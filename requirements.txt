@@ -1,0 +1,13 @@
+# Statistical modeling of medical insurance charges.
+# Python 3.10+. Notebook was developed on Google Colab.
+
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+statsmodels>=0.14       # OLS, Gamma GLM (log link), diagnostics
+pygam>=0.9              # Generalized Additive Models
+patsy>=0.5             # R-style model formulas
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.18
+kagglehub>=0.3         # optional: auto-download the dataset
